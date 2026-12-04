@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\levelup-api",
+    "\\levelup-api\\src",
+    "\\levelup-api\\src\\LevelUp.Api",
+    "\\levelup-api\\src\\LevelUp.Application",
+    "\\levelup-api\\src\\LevelUp.Application\\Graduates"
+  ],
+  "SelectedNode": "\\levelup-api\\src\\LevelUp.Application\\Graduates\\GraduateService.cs",
+  "PreviewInSolutionExplorer": false
+}
